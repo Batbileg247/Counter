@@ -1,0 +1,48 @@
+* {
+    margin: 0%;
+    padding: 0%;
+}
+.body {
+    background-color: blanchedalmond;
+    display: flex;
+    gap: 100px  ;
+    height: 100vh;
+    flex-direction: column;
+}
+.tuw {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 150px;
+}
+.counter {
+    font-family: 'Franklin Gothic Medium', sans-serif;
+    font-size: 45px;
+    color: rgba(39, 39, 39, 0.834);
+}
+.countedNumber {
+    color: rgba(165, 228, 165, 0.915);
+    font-family: 'Franklin Gothic Medium', sans-serif;
+    font-size: 100px;
+    font-weight: 700;
+}
+.numberEyreg {
+    color: rgb(235, 104, 104);
+}
+.numberSurug {
+    color: rgb(98, 190, 199);
+}
+.bttns {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+.bttn {
+    border: 2px;
+    background-color: rgba(39, 39, 39, 0.834);
+    color: white;
+    font-size: 20px;
+    border-radius: 5px;
+    padding: 5px;
+}
